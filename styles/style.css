@@ -23,6 +23,10 @@ main>section{
 .section-title{
 font-size: 2.8rem;
 }
+.brand{
+  font-size: 2.8rem;
+  font-weight: 700;
+}
 /* bg-color-light */
 .bg-light{
   background-color: rgba(255, 144, 14, 0.1);
@@ -58,10 +62,7 @@ font-size: 2.8rem;
   justify-content: space-between;
   align-items: center;
 }
-.brand{
-  font-size: 2.8rem;
-  font-weight: 700;
-}
+
 .nav-item{
   list-style: none;
   margin-right: 40px;
@@ -92,7 +93,47 @@ font-size: 2.8rem;
   max-width: 100%;
   margin-bottom: 30px;
 }
-
+/* fetures style */
+.features-information > .section-title{
+  max-width: 468px;
+  border-left: 5px solid #FF900E;
+  padding-left: 20px;
+}
+.features-section{
+  gap: 140px;
+}
+.features-information{
+  max-width: 586px;
+}
+.features-cards{
+  margin-top: 30px;
+}
+.features-card{
+  max-width: 586px;
+  margin-bottom: 20px;
+  padding: 30px;
+  box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.09);
+  border-radius: 8px;
+}
+.features-title{
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+.features-img img{
+  width: 100%;
+ 
+}
+#experience-badge{
+  padding: 45px 42px;
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-left: -100px;
+  margin-top: -100px;
+}
+#experience-year{
+  font-size: 4rem;
+  font-weight: 700;
+}
 /* teams and features style */
 .teams{
   align-items: center;
@@ -174,7 +215,7 @@ font-size: 2.8rem;
   .small-sc-text-center{
     text-align: center;
   }
-  .navbar, .nav-links, .teams{
+  .navbar, .nav-links, .teams, .features-section{
     flex-direction: column;
   }
   .bannar-title{
@@ -186,17 +227,22 @@ font-size: 2.8rem;
   .our-features{
     margin-left: 10px;
   }
+  #experience-badge{
+    margin-left: 10px;
+    
+  }
   /* fact container */
   .facts-container, .sponsor-companis {
     gap: 30px;
     justify-items: center;
   }
+
 }
 
 /* Mediam device responsive */
 
 @media screen and (min-width:576px) and (max-width:992px) {
-  .teams{
+  .teams, .features-section{
     flex-direction: column;
   }
   .our-features{
@@ -207,5 +253,9 @@ font-size: 2.8rem;
   grid-template-columns: repeat(2, 1fr);
   gap: 30px;
   justify-items: center;
+  }
+  #experience-badge{
+    margin-left: 10px;
+    
   }
 }
